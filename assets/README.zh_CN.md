@@ -25,6 +25,12 @@
 | [`images/readme-hardware-specs.png`](images/readme-hardware-specs.png) | 2172 × 724，PNG RGBA | 保留为可选技术参考图，不再用于首页主视觉。于 2026-09-17 使用内置图像生成工具为本仓库生成；已根据文档中的硬件能力契约核对图中的六项标签与参数。 |
 | [`images/logo-wordmark.png`](images/logo-wordmark.png) | 1648 × 336，PNG RGBA | 从仓库原始 `images/logo.png` 中精确裁切并去除背景的黑色字标；用于中英文项目 README 的浅色主题。 |
 | [`images/logo-wordmark-dark.png`](images/logo-wordmark-dark.png) | 1648 × 336，PNG RGBA | 提取字标的白色版本；README 使用 `<picture>` 在 GitHub 深色主题下显示。 |
+| [`images/ai-passport-microphone/cover-zh.png`](images/ai-passport-microphone/cover-zh.png) | 1152 × 1536，PNG | 2026-12-18 为 AI Passport 麦克风社区投稿制作的中文 3:4 封面，项目自有设计。背景配色参考用户提供的深色/暖橙设计图，没有复用参考图像素。 |
+| [`images/ai-passport-microphone/cover-en.png`](images/ai-passport-microphone/cover-en.png) | 1152 × 1536，PNG | 同一封面的英文版本，来源与许可说明相同。 |
+| [`images/ai-passport-microphone/ui-live.png`](images/ai-passport-microphone/ui-live.png) | 720 × 960，PNG | 麦克风传输状态的 UI 预览：在 Mac 主机用同一份 LVGL 界面源码按 240 × 320 渲染后放大 3 倍。不是串口设备截图，项目自有设计。 |
+| [`images/ai-passport-microphone/ui-ready.png`](images/ai-passport-microphone/ui-ready.png) | 720 × 960，PNG | UI 预览：READY / CONNECT USB-C TO MAC。渲染来源与许可相同。 |
+| [`images/ai-passport-microphone/ui-muted.png`](images/ai-passport-microphone/ui-muted.png) | 720 × 960，PNG | UI 预览：MUTED / MIC PAUSED / SILENT。渲染来源与许可相同。 |
+| [`images/ai-passport-microphone/device-screen-linked.png`](images/ai-passport-microphone/device-screen-linked.png) | 240 × 320，PNG + [`回执`](images/ai-passport-microphone/device-screen-linked.png.fap-capture.json) | 2026-12-19 在最终 `8aa217…` 固件上取得的 AI Passport 真实串口截图，使用官方 `capture-screen` 并在 `STOP` 后采集；屏幕显示 `LINKED / STARTING STREAM...`。SHA-256 `1e373bb1…`。 |
 
 - 使用描述性命名，并记录尺寸、像素格式、转换步骤与目标路径。
 - 优先采用适合 240 × 320 RGB565 显示的格式，并纳入 Flash 与内部 RAM 考量。

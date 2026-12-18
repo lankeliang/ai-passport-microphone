@@ -207,6 +207,7 @@ provide reference material. Choose the entry that matches your task.
 | [Development](/docs/development/README.md) | AI workflow, engineering conventions, CI, and release guidance |
 | [AI skills](/skills/README.md) | Development, environment setup, builds, device testing, and debugging |
 | [Hardware](/docs/hardware-design/README.md) | Board facts, interface boundaries, acceptance checklists, and troubleshooting |
+| [AI Passport Microphone](/docs/apps/ai-passport-microphone/README.md) | USB-C CDC microphone replacement route, Mac helper, protocol, tests, and recovery |
 | [Chinese fonts](/docs/development/engineering/lvgl-chinese-fonts.md) | Glyph coverage, widget font selection, and blank-text troubleshooting |
 | [Wi-Fi provisioning](/docs/development/engineering/wifi-provisioning.md) | Bluetooth provisioning reference and companion mini program |
 | [Community projects and experience](/docs/reference/README.md) | Playbooks and reusable knowledge under `docs/reference/<username>/` |

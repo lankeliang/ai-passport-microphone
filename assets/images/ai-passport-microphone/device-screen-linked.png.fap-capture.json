@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "protocol": "FAP_SCREENSHOT_V1",
+  "source": "serial-framebuffer",
+  "screenshot": "device-screen-linked.png",
+  "sha256": "1e373bb1c756ee868b9001b7e7b18b026ef78e04a8ed0570b088c2f2301fd29c",
+  "width": 240,
+  "height": 320,
+  "port": "/dev/cu.usbmodem21201",
+  "capturedAt": 1797613482
+}

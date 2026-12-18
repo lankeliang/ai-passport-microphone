@@ -1,0 +1,1 @@
+This update adds a public GitHub source repository and Release download for the Mac companion, with clear install steps for the driver and helper. Gameplay, interface, and firmware are unchanged.

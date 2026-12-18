@@ -42,6 +42,15 @@ run_static_checks() {
     "${CC:-cc}" -std=c11 -Wall -Wextra -Werror -Imain \
         tests/test_key_guard.c -o "${test_dir}/test_key_guard"
     "${test_dir}/test_key_guard"
+    "${CC:-cc}" -std=c11 -Wall -Wextra -Werror \
+        -Icomponents/mic_protocol/include \
+        tests/test_mic_protocol.c components/mic_protocol/mic_protocol.c \
+        -o "${test_dir}/test_mic_protocol"
+    "${test_dir}/test_mic_protocol"
+    "${CC:-cc}" -std=c11 -Wall -Wextra -Werror -Imain \
+        tests/test_mic_runtime.c main/mic_runtime.c \
+        -o "${test_dir}/test_mic_runtime"
+    "${test_dir}/test_mic_runtime"
     "${CC:-cc}" -std=c11 -Wall -Wextra -Werror -Icomponents/bsp/src \
         tests/test_bsp_display_rounding.c components/bsp/src/bsp_display_rounding.c \
         -o "${test_dir}/test_bsp_display_rounding"

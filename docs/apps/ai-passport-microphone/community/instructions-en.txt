@@ -1,0 +1,5 @@
+1. Open this play’s source repository and download the Mac package from Releases. Unzip it, run mac/scripts/install.sh from that folder (enter your Mac password when prompted), then run sudo killall coreaudiod.
+2. Connect AI Passport with a data-capable USB-C cable. In System Settings > Sound > Input, choose AI Passport Microphone and allow microphone access in your app.
+3. Once the screen shows LIVE, start speaking. Tap OK to mute and tap again to resume.
+4. Hold OK for about half a second to ask Siri. A long press does not toggle mute; the Mac must be unlocked with Siri set up.
+5. To stop, end voice input in your app or unplug the cable. Plugging it back in reconnects the microphone automatically.
