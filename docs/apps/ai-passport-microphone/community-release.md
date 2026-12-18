@@ -4,27 +4,29 @@
 
 # AI Passport Community Release Kit
 
-Prepared 2026-12-18, hardware-verified 2026-12-19, and **submitted for review**
-the same day with the creator's one-time authorization.
+Prepared 2026-12-18, hardware-verified 2026-12-19, and submitted with the
+creator's one-time authorization. The first releases were approved and published;
+a follow-up update fixing Mac distribution was submitted for review.
 
-| Site | Project ID | Revision ID | Slug | Status |
-| --- | ---: | ---: | --- | --- |
-| China (`--profile cn`) | 3461 | 8864 | `ai-passport-siri` | `approved` / `published` |
-| Overseas (`--profile com`) | 189 | 254 | `ai-passport-microphone-tap-to-mute-hold-fo` | `approved` / `published` |
+| Site | Project ID | Published revision | Pending update | Slug |
+| --- | ---: | ---: | ---: | --- |
+| China (`--profile cn`) | 3461 | 8864 | 8867 | `ai-passport-siri` |
+| Overseas (`--profile com`) | 189 | 254 | 255 | `ai-passport-microphone-tap-to-mute-hold-fo` |
 
-Both sites read back `deviceCompatibility: standard`, and the server assigned
-category `productivity`. The overseas project is linked to `originSite: cn`,
-`originProjectId: 3461`. Both sites approved and published the play on
-2026-12-19 (the machine review completed at 2026-12-18 17:27 UTC).
+Both sites read back `deviceCompatibility: standard` for the pending update. The
+server assigned category `productivity` on the China site and `developer` on the
+overseas site. The overseas project is linked to `originSite: cn`,
+`originProjectId: 3461`. The initial play was published on 2026-12-19 (machine
+review at 2026-12-18 17:27 UTC). The pending update is **not published yet**.
 
-**Known distribution gap:** both published listings have an empty source URL and
-no downloadable Mac client. The Mac driver and helper must be installed for the
-microphone to appear and work, but the current listing gives users no way to get
-them. The firmware alone is not sufficient: this chip has no native USB Audio
-Class. A follow-up revision must publish a Mac install package or public source
-URL and update the instructions to link to it. The existing create-once
-authorization cannot update a published play; a new official update authorization
-is required.
+**Mac distribution fix in the pending update:** the new revision points to the
+public source repository `https://github.com/lankeliang/ai-passport-microphone`,
+whose [v1.0.0 Release](https://github.com/lankeliang/ai-passport-microphone/releases/tag/v1.0.0)
+contains the Mac driver, helper, install scripts, firmware and instructions. The
+instructions now tell users to download the Mac package from Releases, run the
+install script and restart Core Audio. The published revisions still lack that
+download until this update is approved. The firmware alone cannot provide the
+macOS virtual input.
 
 The prepared firmware is `build/FoloToy-AI-Passport-full.bin` (a merged image,
 SHA-256 `8aa217447523f0f71c00108188b11bcb6efbfb10c06b5a184f0385e722dd9c08`).
@@ -125,14 +127,17 @@ photographs.
 
 ## Submission status and follow-up
 
-1. The hardware checks are complete for `8aa21744…`. The submission has already
-   been made; do not resubmit it. If the capture receipt is
-   older than 24 hours, use the [guide](guide.md) procedure to recapture and
-   update the receipt. Never present a host preview as a serial capture.
+1. The hardware checks are complete for `8aa21744…`. The first release is
+   published and the follow-up update is pending review; do not resubmit either.
+   If the capture receipt is older than 24 hours, use the [guide](guide.md)
+   procedure to recapture and update the receipt. Never present a host preview
+   as a serial capture.
 2. Review status and any moderation notes through `projects --profile cn` and
    `projects --profile com`.
-3. Push the feature branch before using the source URL; until then the configured
-   Gitee remote shows the upstream baseline. The source field is optional.
+3. The source is public at
+   `https://github.com/lankeliang/ai-passport-microphone`, with the
+   [Mac package](https://github.com/lankeliang/ai-passport-microphone/releases/tag/v1.0.0)
+   in its Release.
 4. For a future update, use a fresh official update authorization, re-run the
    live `tags` command, and preview the revised content before upload.
 

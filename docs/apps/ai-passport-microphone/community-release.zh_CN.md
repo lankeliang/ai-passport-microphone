@@ -4,23 +4,25 @@
 
 # AI Passport 社区发布资料包
 
-2026-12-18 为 AI Passport 社区发布工具准备，2026-12-19 完成真机验证并于同日用
-创作者的一次性授权**提交审核**。
+2026-12-18 为 AI Passport 社区发布工具准备，2026-12-19 完成真机验证并用创作者的
+一次性授权提交。首次发布已审核通过；随后提交了一次修复 Mac 分发入口的更新。
 
-| 站点 | 项目 ID | 版本 ID | Slug | 状态 |
-| --- | ---: | ---: | --- | --- |
-| 国内站（`--profile cn`） | 3461 | 8864 | `ai-passport-siri` | `approved` / `published` |
-| 海外站（`--profile com`） | 189 | 254 | `ai-passport-microphone-tap-to-mute-hold-fo` | `approved` / `published` |
+| 站点 | 项目 ID | 已发布版本 | 待审核更新 | Slug |
+| --- | ---: | ---: | ---: | --- |
+| 国内站（`--profile cn`） | 3461 | 8864 | 8867 | `ai-passport-siri` |
+| 海外站（`--profile com`） | 189 | 254 | 255 | `ai-passport-microphone-tap-to-mute-hold-fo` |
 
-两站回读均为 `deviceCompatibility: standard`，服务端分配的分类是 `productivity`。
-海外项目已关联 `originSite: cn`、`originProjectId: 3461`。两站已于 2026-12-19
-（机器审核完成于 2026-12-18 17:27 UTC）审核通过并发布。
+待审核更新在两站回读均为 `deviceCompatibility: standard`。服务端给国内站分配的
+分类为 `productivity`，给海外站分配的分类为 `developer`。海外项目已关联
+`originSite: cn`、`originProjectId: 3461`。首次发布已于 2026-12-19（机器审核完成
+于 2026-12-18 17:27 UTC）通过；**待审核更新尚未发布**。
 
-**已确认的分发缺口：** 两站当前已发布的条目源码地址为空，也没有可下载的 Mac 客户端。
-麦克风要出现并工作，必须安装 Mac 驱动和辅助程序，但现在的页面没有给用户获取它们的
-途径。只提交固件不够：这颗芯片没有原生 USB Audio Class。后续修订必须公开 Mac 安装
-包或公开源码 URL，并修改使用说明链接到它。已有的 create-once 授权不能更新已发布
-玩法，需要新的官方更新授权。
+**待审核更新中的 Mac 分发修复：** 新版本指向公开源码仓库
+`https://github.com/lankeliang/ai-passport-microphone`；其
+[v1.0.0 Release](https://github.com/lankeliang/ai-passport-microphone/releases/tag/v1.0.0)
+包含 Mac 驱动、辅助程序、安装脚本、固件和说明。使用说明现在会告诉用户从 Releases
+下载 Mac 包、运行安装脚本并重启 Core Audio。当前已发布的旧版本在更新过审前仍没有
+该下载入口；只靠固件不能提供 macOS 虚拟输入。
 
 准备好的固件是 `build/FoloToy-AI-Passport-full.bin`（合并镜像，SHA-256
 `8aa217447523f0f71c00108188b11bcb6efbfb10c06b5a184f0385e722dd9c08`）。它已通过
@@ -124,10 +126,13 @@ python3 .../folotoy-ai-passport-publisher/scripts/publisher.py validate \
 
 ## 提交状态与后续
 
-1. `8aa21744…` 的硬件验收已完成，本次提交也已发出，请勿重复投稿。如果截图回执超过 24 小时，按
-   [指南](guide.zh_CN.md)的流程重新采集并更新回执。绝不能把主机预览说成串口截图。
+1. `8aa21744…` 的硬件验收已完成；首次发布已过审，后续更新正在待审核，请勿重复投稿。
+   如果截图回执超过 24 小时，按 [指南](guide.zh_CN.md) 的流程重新采集并更新回执。
+   绝不能把主机预览说成串口截图。
 2. 通过 `projects --profile cn` 和 `projects --profile com` 查看审核状态及审核备注。
-3. 使用源码地址前先推送功能分支；否则 Gitee remote 仍指向上游基线。源码字段是可选的。
+3. 源码已公开在 `https://github.com/lankeliang/ai-passport-microphone`；其
+   [v1.0.0 Release](https://github.com/lankeliang/ai-passport-microphone/releases/tag/v1.0.0)
+   提供 Mac 安装包。
 4. 以后更新时使用全新的官方更新授权，重新运行实时 `tags` 命令，并先预览修改内容
    再上传。
 
